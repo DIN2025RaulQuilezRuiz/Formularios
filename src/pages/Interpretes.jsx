@@ -1,4 +1,5 @@
 import '../assets/index.css'
+import { Link } from 'react-router-dom';
 import Modelo from "../components/Modelo.jsx"
 import peliculas from "../data/peliculas.js";
 
@@ -13,14 +14,18 @@ function Interpretes() {
         
           {peliculas.map((pelicula) =>
             pelicula.actores.map((interprete, index) =>
-              <Modelo
-              key={index}
-              nombre={interprete.nombre}
-              foto={interprete.imagen}
-              esNota10={pelicula.nota === 10}
+              <Link 
+                key={`${pelicula.id}-${index}`}
+                to={`/interprete/${pelicula.id}/${index}`}
               >
-                {interprete.biografia}
-              </Modelo>
+                <Modelo
+                  nombre={interprete.nombre}
+                  foto={interprete.imagen}
+                  esNota10={pelicula.nota === 10}
+                >
+                  {interprete.biografia}
+                </Modelo>
+              </Link>
           ))}
         </div>
         </>

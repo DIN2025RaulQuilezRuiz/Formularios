@@ -14,11 +14,9 @@ function Largometrajes() {
       
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-1 w-full mt-8">
         
-          {peliculas.map((pelicula, index) =>
-            
-            <Link to={`/peliculas/${pelicula.id}`}>
+          {peliculas.map((pelicula) =>
+            <Link key={pelicula.id} to={`/peliculas/${pelicula.id}`}>
               <Modelo
-                key={index}
                 nombre={pelicula.nombre}
                 foto={pelicula.cartelera}
               >
@@ -26,6 +24,7 @@ function Largometrajes() {
               </Modelo>
             </Link>
           )}
+
 
         </div>
     </>

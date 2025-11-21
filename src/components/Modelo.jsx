@@ -6,7 +6,6 @@ function Modelo(props) {
         <>
         
             <article
-                tabIndex="0" // Permite navegar con Tab
                 className="flex flex-col items-start gap-3 p-4 m-5 rounded-lg secondary-bg shadow-md hover:shadow-lg transition-shadow duration-300"
             >
                 {/* Imagen del intérprete con figcaption oculto para lectores de pantalla */}
