@@ -13,6 +13,7 @@ function Navigate() {
                 <NavLink to='/peliculas' onClick={() => setOpen(false)}>Peliculas</NavLink>
                 <NavLink to='/interpretes' onClick={() => setOpen(false)}>Interpretes</NavLink>
                 <NavLink to='/admin' onClick={() => setOpen(false)}>Admin</NavLink>
+                <NavLink to='/formulario' onClick={() => setOpen(false)}>Formulario</NavLink>
             </nav>
         </>
     )
